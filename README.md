@@ -1,3 +1,4 @@
+<!--suppress HtmlDeprecatedAttribute -->
 <div align=center>
 
 ![Nephra building blocks in a crimson forest, watermark saying "Alexia"](https://raw.githubusercontent.com/axialeaa/Axialeaa-BrandingAssets/refs/heads/main/MODS/Nephra/cover.png)
@@ -44,7 +45,7 @@ evacuates the lava inside, turning it back into Nephra.
 
 ## 📽️ Showcase video
 
-[![Original teaser video](https://img.youtube.com/vi/pYQtyCenUzE/maxresdefault.jpg)](https://youtube.com/watch?v=pYQtyCenUzE>)
+[![Original teaser video](https://img.youtube.com/vi/pYQtyCenUzE/maxresdefault.jpg)](https://youtube.com/watch?v=pYQtyCenUzE)
 
 ## 🎨 Customization
 
