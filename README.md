@@ -27,20 +27,14 @@
   </a>
 </p>
 
-<h3 align=center>Magma Blocks have a special property...</h3>
+<h2 align=center>Magma Blocks have a special property...</h2>
 
-<p align=center>
-    They are actually entirely hollow, featuring a deeply vast and fractalline network of interconnected chambers. Caving studies suggest the formation (and later, expansion) of these chambers occurs sometime after the rock's initial formation, rendering the pressure of the inner plexus incredibly low; much lower than the intensity of the nether's atmosphere.
-</p>
+They are actually entirely hollow, featuring a deeply vast and fractalline network of interconnected chambers. Caving studies suggest the formation (and later, expansion) of these chambers occurs sometime after the rock's initial formation, rendering the pressure of the inner plexus incredibly low; much lower than the intensity of the nether's atmosphere.
 
-<p align=center>
-    When a fluid of high pressure meets an area of low pressure, it rushes to fill the space. "<i>Magma Block</i>" is the friendly name given to the lava-infused, suction-retained counterpart of a rock called <b>Nephra</b>.
-</p>
+When a fluid of high pressure meets an area of low pressure, it rushes to fill the space. "*Magma Block*" is the friendly name given to the lava-infused, suction-retained counterpart of a rock called **Nephra**.
 
-<p align=center>
-    Placing a Magma Block in a cold environment next to a cooling catalyst (i.e. ice) slowly evacuates the lava inside, turning it back into Nephra.
-</p>
+Placing a Magma Block in a cold environment next to a cooling catalyst (i.e. ice) slowly evacuates the lava inside, turning it back into Nephra.
 
-<h3 align=center>📽️ Showcase video:</h3>
+<h2 align=center>📽️ Showcase video:</h2>
 
 [![Original teaser video](https://img.youtube.com/vi/pYQtyCenUzE/maxresdefault.jpg)](https://www.youtube.com/watch?v=pYQtyCenUzE)
