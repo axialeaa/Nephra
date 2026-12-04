@@ -44,5 +44,3 @@
 <h3 align=center>📽️ Showcase video:</h3>
 
 [![Original teaser video](https://img.youtube.com/vi/pYQtyCenUzE/maxresdefault.jpg)](https://www.youtube.com/watch?v=pYQtyCenUzE)
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pYQtyCenUzE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
