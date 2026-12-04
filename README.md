@@ -28,7 +28,7 @@
   <img alt="discord-singular" height="64" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy-minimal/social/discord-singular_vector.svg">
 </a>
 
-## 📝 Magma Blocks have a special property...
+# 📝 Magma Blocks have a special property...
 
 They are actually entirely hollow, featuring a deeply vast and fractalline network of
 interconnected chambers. Caving studies suggest the formation (and later, expansion)
@@ -57,5 +57,7 @@ them to be! They each must be prefixed with the namespace `nephra` in commands.
 |         `instant_block_cooling`          | Blue Ice cools Magma Blocks instantly. Points to block tag `#nephra:instant_magma_coolants`. "IN_COLD_BIOME" requires that the block is also in a cold biome. |     FALSE     | TRUE, FALSE, IN_COLD_BIOME |                                                 
 | `passive_biome_cooling_requires_coolant` | Ice is required for passive cooling in cold biomes. Points to block tag `#nephra:passive_magma_coolants`.                                                     |     true      |        true, false         |                                                                  
 |      `passive_biome_cooling_ticks`       | Magma Block cooling time in cold biomes. Time (in ticks) from the first random-tick after placement, when the Magma Block cools into Nephra.                  |     true      |           0...∞            |
+
+<img src="https://raw.githubusercontent.com/axialeaa/Axialeaa-BrandingAssets/refs/heads/main/MODS/no%20ai.png" width="20%" alt="Proudly 100% Human"/>
 
 </div>
