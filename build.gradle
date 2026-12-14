@@ -63,6 +63,7 @@ publishMods {
     discord {
         webhookUrl = providers.gradleProperty("secrets.discord_webhook_url")
         username = "$mod_name Update Tracker"
+        setPlatforms(publishMods.platforms.modrinth)
         content = changelog.map { "# " + updateName + '\n' + it + "\n-# ||<@&1201276927428804741>||" }
     }
 }
@@ -71,7 +72,7 @@ dependencies {
     minecraft("com.mojang:minecraft:$mcVersion")
 
     implementation("net.fabricmc:fabric-loader:${project.loader_version}")
-    implementation("net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}+$mcVersion")
+    implementation("net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}")
     implementation(include("maven.modrinth:registrar:${project.registrar_version}"))
 
     runtimeOnly("com.terraformersmc:modmenu:${project.modmenu_version}")

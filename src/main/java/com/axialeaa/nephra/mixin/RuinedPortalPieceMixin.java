@@ -4,7 +4,7 @@ import com.axialeaa.nephra.registry.ModBlocks;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
@@ -37,8 +37,8 @@ public class RuinedPortalPieceMixin {
 		throw new AssertionError();
 	}
 
-	@Inject(method = "makeSettings(Lnet/minecraft/core/HolderLookup$Provider;Lnet/minecraft/world/level/block/Mirror;Lnet/minecraft/world/level/block/Rotation;Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece$VerticalPlacement;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece$Properties;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructurePlaceSettings;", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece;getBlockReplaceRule(Lnet/minecraft/world/level/block/Block;FLnet/minecraft/world/level/block/Block;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/ProcessorRule;", ordinal = 0))
-	private static void replaceSomeNetherrack(HolderLookup.Provider registries, Mirror mirror, Rotation rotation, RuinedPortalPiece.VerticalPlacement verticalPlacement, BlockPos pivot, RuinedPortalPiece.Properties properties, CallbackInfoReturnable<StructurePlaceSettings> cir, @Local(name = "rules") List<ProcessorRule> rules) {
+	@Inject(method = "makeSettings(Lnet/minecraft/core/HolderGetter$Provider;Lnet/minecraft/world/level/block/Mirror;Lnet/minecraft/world/level/block/Rotation;Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece$VerticalPlacement;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece$Properties;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructurePlaceSettings;", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece;getBlockReplaceRule(Lnet/minecraft/world/level/block/Block;FLnet/minecraft/world/level/block/Block;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/ProcessorRule;", ordinal = 0))
+	private static void replaceSomeNetherrack(HolderGetter.Provider registries, Mirror mirror, Rotation rotation, RuinedPortalPiece.VerticalPlacement verticalPlacement, BlockPos pivot, RuinedPortalPiece.Properties properties, CallbackInfoReturnable<StructurePlaceSettings> cir, @Local(name = "rules") List<ProcessorRule> rules) {
 		if (properties.cold())
 			rules.add(getBlockReplaceRule(Blocks.NETHERRACK, PROBABILITY_OF_NEPHRA_INSTEAD_OF_NETHERRACK, ModBlocks.NEPHRA.get()));
 	}
